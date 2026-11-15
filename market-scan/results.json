@@ -1,16 +1,31 @@
 {
-  "scan_date": "2026-09-25T08:00:13.404666",
-  "stocks_scanned": 6,
+  "scan_date": "2026-11-11T08:00:15.326676",
+  "stocks_scanned": 9,
   "opportunities": [
+    {
+      "ticker": "NTPC.BSE",
+      "name": "NTPC",
+      "price": 328.4,
+      "change": 1.5932,
+      "signals": [
+        {
+          "type": "price_rally",
+          "value": 1.5932,
+          "reason": "Rally: +1.6%"
+        }
+      ],
+      "prediction_score": 15,
+      "recommendation": "NEUTRAL"
+    },
     {
       "ticker": "POWERGRID.BSE",
       "name": "POWERGRID",
-      "price": 267.0,
-      "change": -1.2574,
+      "price": 258.2,
+      "change": -1.262,
       "signals": [
         {
           "type": "price_drop",
-          "value": -1.2574,
+          "value": -1.262,
           "reason": "Drop: -1.3%"
         }
       ],
@@ -18,30 +33,105 @@
       "recommendation": "NEUTRAL"
     },
     {
-      "ticker": "CONCOR.BSE",
-      "name": "CONCOR",
-      "price": 466.0,
-      "change": 0.1935,
+      "ticker": "DRREDDY.BSE",
+      "name": "DRREDDY",
+      "price": 1385.0,
+      "change": 1.0064,
+      "signals": [
+        {
+          "type": "price_rally",
+          "value": 1.0064,
+          "reason": "Rally: +1.0%"
+        }
+      ],
+      "prediction_score": 15,
+      "recommendation": "NEUTRAL"
+    },
+    {
+      "ticker": "APOLLOHOSP.BSE",
+      "name": "APOLLOHOSP",
+      "price": 8538.0,
+      "change": 1.1012,
+      "signals": [
+        {
+          "type": "price_rally",
+          "value": 1.1012,
+          "reason": "Rally: +1.1%"
+        }
+      ],
+      "prediction_score": 15,
+      "recommendation": "NEUTRAL"
+    },
+    {
+      "ticker": "SUNPHARMA.BSE",
+      "name": "SUNPHARMA",
+      "price": 1905.0,
+      "change": -0.5274,
       "signals": [
         {
           "type": "volatility",
-          "value": 3.344155844155842,
-          "reason": "Range: 3.3%"
+          "value": 2.193211488250653,
+          "reason": "Range: 2.2%"
         }
       ],
       "prediction_score": 10,
       "recommendation": "NEUTRAL"
     },
     {
-      "ticker": "MARUTI.BSE",
-      "name": "MARUTI",
-      "price": 12013.3496,
-      "change": -1.5703,
+      "ticker": "HDFCBANK.BSE",
+      "name": "HDFCBANK",
+      "price": 796.1,
+      "change": 1.5175,
+      "signals": [
+        {
+          "type": "price_rally",
+          "value": 1.5175,
+          "reason": "Rally: +1.5%"
+        },
+        {
+          "type": "high_volume",
+          "value": 3.959442,
+          "reason": "Vol: 4.0M"
+        },
+        {
+          "type": "volatility",
+          "value": 2.0028881773089777,
+          "reason": "Range: 2.0%"
+        }
+      ],
+      "prediction_score": 40,
+      "recommendation": "WATCH"
+    },
+    {
+      "ticker": "INFY.BSE",
+      "name": "INFY",
+      "price": 1153.9,
+      "change": -2.2657,
       "signals": [
         {
           "type": "price_drop",
-          "value": -1.5703,
-          "reason": "Drop: -1.6%"
+          "value": -2.2657,
+          "reason": "Drop: -2.3%"
+        },
+        {
+          "type": "volatility",
+          "value": 2.4207369323050556,
+          "reason": "Range: 2.4%"
+        }
+      ],
+      "prediction_score": 35,
+      "recommendation": "WATCH"
+    },
+    {
+      "ticker": "ICICIBANK.BSE",
+      "name": "ICICIBANK",
+      "price": 1585.0,
+      "change": 1.0198,
+      "signals": [
+        {
+          "type": "price_rally",
+          "value": 1.0198,
+          "reason": "Rally: +1.0%"
         }
       ],
       "prediction_score": 15,
