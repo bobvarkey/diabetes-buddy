@@ -1,77 +1,77 @@
 {
-  "scan_date": "2026-11-17T08:00:37.666837",
-  "stocks_scanned": 9,
+  "scan_date": "2026-11-24T08:00:18.152746",
+  "stocks_scanned": 8,
   "opportunities": [
     {
-      "ticker": "MFSL.BSE",
-      "name": "MFSL",
-      "price": 1427.8,
-      "change": 2.0586,
-      "signals": [
-        {
-          "type": "price_rally",
-          "value": 2.0586,
-          "reason": "Rally: +2.1%"
-        },
-        {
-          "type": "volatility",
-          "value": 3.2431661855376173,
-          "reason": "Range: 3.2%"
-        }
-      ],
-      "prediction_score": 25,
-      "recommendation": "NEUTRAL"
-    },
-    {
-      "ticker": "AARTIIND.BSE",
-      "name": "AARTIIND",
-      "price": 474.25,
-      "change": -1.5773,
+      "ticker": "SBIN.BSE",
+      "name": "SBIN",
+      "price": 1131.1,
+      "change": -2.9057,
       "signals": [
         {
           "type": "price_drop",
-          "value": -1.5773,
+          "value": -2.9057,
+          "reason": "Drop: -2.9%"
+        },
+        {
+          "type": "volatility",
+          "value": 4.578405188859214,
+          "reason": "Range: 4.6%"
+        }
+      ],
+      "prediction_score": 45,
+      "recommendation": "WATCH"
+    },
+    {
+      "ticker": "KOTAKBANK.BSE",
+      "name": "KOTAKBANK",
+      "price": 503.0,
+      "change": -2.5194,
+      "signals": [
+        {
+          "type": "price_drop",
+          "value": -2.5194,
+          "reason": "Drop: -2.5%"
+        },
+        {
+          "type": "volatility",
+          "value": 3.8657563227233323,
+          "reason": "Range: 3.9%"
+        }
+      ],
+      "prediction_score": 45,
+      "recommendation": "WATCH"
+    },
+    {
+      "ticker": "HINDUNILVR.BSE",
+      "name": "HINDUNILVR",
+      "price": 2020.95,
+      "change": -1.6091,
+      "signals": [
+        {
+          "type": "price_drop",
+          "value": -1.6091,
           "reason": "Drop: -1.6%"
         },
         {
           "type": "volatility",
-          "value": 2.6201774293377325,
-          "reason": "Range: 2.6%"
+          "value": 2.804279454722489,
+          "reason": "Range: 2.8%"
         }
       ],
       "prediction_score": 25,
       "recommendation": "NEUTRAL"
     },
     {
-      "ticker": "GODREJCP.BSE",
-      "name": "GODREJCP",
-      "price": 890.95,
-      "change": 2.4669,
-      "signals": [
-        {
-          "type": "price_rally",
-          "value": 2.4669,
-          "reason": "Rally: +2.5%"
-        },
-        {
-          "type": "volatility",
-          "value": 3.0750660995516728,
-          "reason": "Range: 3.1%"
-        }
-      ],
-      "prediction_score": 25,
-      "recommendation": "NEUTRAL"
-    },
-    {
-      "ticker": "SUNPHARMA.BSE",
-      "name": "SUNPHARMA",
-      "price": 1866.95,
-      "change": -0.7417,
+      "ticker": "COLPAL.BSE",
+      "name": "COLPAL",
+      "price": 1760.0,
+      "change": -0.0341,
       "signals": [
         {
           "type": "volatility",
-          "value": 2.178816910379234,
-          "reason": "Range: 2.2%"
+          "value": 2.0424373085215026,
+          "reason": "Range: 2.0%"
         }
       ],
       "prediction_score": 10,
@@ -80,17 +80,82 @@
     {
       "ticker": "HDFCBANK.BSE",
       "name": "HDFCBANK",
-      "price": 816.0,
-      "change": 1.6126,
+      "price": 818.0,
+      "change": -3.2239,
       "signals": [
         {
-          "type": "price_rally",
-          "value": 1.6126,
-          "reason": "Rally: +1.6%"
+          "type": "price_drop",
+          "value": -3.2239,
+          "reason": "Drop: -3.2%"
+        },
+        {
+          "type": "volatility",
+          "value": 5.257009345794392,
+          "reason": "Range: 5.3%"
         }
       ],
-      "prediction_score": 15,
+      "prediction_score": 45,
+      "recommendation": "WATCH"
+    },
+    {
+      "ticker": "ICICIBANK.BSE",
+      "name": "ICICIBANK",
+      "price": 1585.4,
+      "change": -3.3882,
+      "signals": [
+        {
+          "type": "price_drop",
+          "value": -3.3882,
+          "reason": "Drop: -3.4%"
+        },
+        {
+          "type": "volatility",
+          "value": 3.5955877871899564,
+          "reason": "Range: 3.6%"
+        }
+      ],
+      "prediction_score": 45,
+      "recommendation": "WATCH"
+    },
+    {
+      "ticker": "BHARTIARTL.BSE",
+      "name": "BHARTIARTL",
+      "price": 2130.0,
+      "change": -1.183,
+      "signals": [
+        {
+          "type": "price_drop",
+          "value": -1.183,
+          "reason": "Drop: -1.2%"
+        },
+        {
+          "type": "volatility",
+          "value": 2.268146434128594,
+          "reason": "Range: 2.3%"
+        }
+      ],
+      "prediction_score": 25,
       "recommendation": "NEUTRAL"
+    },
+    {
+      "ticker": "LT.BSE",
+      "name": "LT",
+      "price": 4102.0,
+      "change": -2.3566,
+      "signals": [
+        {
+          "type": "price_drop",
+          "value": -2.3566,
+          "reason": "Drop: -2.4%"
+        },
+        {
+          "type": "volatility",
+          "value": 3.1070422397685755,
+          "reason": "Range: 3.1%"
+        }
+      ],
+      "prediction_score": 35,
+      "recommendation": "WATCH"
     }
   ],
   "config": {

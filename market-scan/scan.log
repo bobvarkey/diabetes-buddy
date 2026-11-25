@@ -3410,3 +3410,61 @@ Fetching 10 quotes...
   ✅ RELIANCE: ₹1370.00 (+0.59%)
   ✅ HDFCBANK: ₹820.50 (+1.58%)
   ⚠️ INFY: Failed
+Starting Enhanced Market Scan...
+Fetching 10 quotes...
+  ✅ ONGC: ₹223.50 (-0.45%)
+  ✅ COALINDIA: ₹390.00 (-0.51%)
+  ⚠️ NTPC: Failed
+  ✅ POWERGRID: ₹268.50 (+1.70%)
+  ✅ DRREDDY: ₹1390.50 (-0.54%)
+  ✅ SUNPHARMA: ₹1885.10 (-0.94%)
+  ✅ CIPLA: ₹1414.95 (-0.07%)
+  ✅ RELIANCE: ₹1375.10 (+0.37%)
+  ✅ HDFCBANK: ₹845.25 (+3.02%)
+  ✅ INFY: ₹1096.40 (+0.54%)
+
+=======================================================
+MARKET SCAN - 2026-11-23 08:00
+=======================================================
+Sensitivity: high | Macro: neutral
+Thresholds: Drop <-1.0%, Rally >1.0%
+Scanned: 9 stocks | Opportunities: 3
+
+WATCH (30-50):
+  HDFCBANK.BSE ₹845.25 (+3.02%) | 40
+
+Top Movers:
+  Gainers: HDFCBANK.BSE:+3.0%, POWERGRID.BSE:+1.7%, INFY.BSE:+0.5%
+  Losers: SUNPHARMA.BSE:-0.9%, DRREDDY.BSE:-0.5%, COALINDIA.BSE:-0.5%
+=======================================================
+Starting Enhanced Market Scan...
+Fetching 10 quotes...
+  ✅ SBIN: ₹1131.10 (-2.91%)
+  ✅ KOTAKBANK: ₹503.00 (-2.52%)
+  ✅ HINDUNILVR: ₹2020.95 (-1.61%)
+  ✅ COLPAL: ₹1760.00 (-0.03%)
+  ⚠️ TITAN: Failed
+  ✅ HDFCBANK: ₹818.00 (-3.22%)
+  ⚠️ INFY: Failed
+  ✅ ICICIBANK: ₹1585.40 (-3.39%)
+  ✅ BHARTIARTL: ₹2130.00 (-1.18%)
+  ✅ LT: ₹4102.00 (-2.36%)
+
+=======================================================
+MARKET SCAN - 2026-11-24 08:00
+=======================================================
+Sensitivity: high | Macro: neutral
+Thresholds: Drop <-1.0%, Rally >1.0%
+Scanned: 8 stocks | Opportunities: 8
+
+WATCH (30-50):
+  SBIN.BSE ₹1131.10 (-2.91%) | 45
+  KOTAKBANK.BSE ₹503.00 (-2.52%) | 45
+  HDFCBANK.BSE ₹818.00 (-3.22%) | 45
+  ICICIBANK.BSE ₹1585.40 (-3.39%) | 45
+  LT.BSE ₹4102.00 (-2.36%) | 35
+
+Top Movers:
+  Gainers: COLPAL.BSE:+-0.0%, BHARTIARTL.BSE:+-1.2%, HINDUNILVR.BSE:+-1.6%
+  Losers: ICICIBANK.BSE:-3.4%, HDFCBANK.BSE:-3.2%, SBIN.BSE:-2.9%
+=======================================================
