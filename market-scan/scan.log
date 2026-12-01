@@ -3549,3 +3549,28 @@ Top Movers:
   Gainers: TCS.BSE:+5.0%, INFY.BSE:+4.7%, HDFCBANK.BSE:+2.7%
   Losers: PIDILITIND.BSE:-1.0%, SBIN.BSE:-0.1%, LT.BSE:0.0%
 =======================================================
+Starting Enhanced Market Scan...
+Fetching 10 quotes...
+  ⚠️ COLPAL: Failed
+  ✅ TORNTPHARM: ₹5022.80 (+0.37%)
+  ✅ MFSL: ₹1427.40 (-1.55%)
+  ✅ ADANIPOWER: ₹205.30 (-1.27%)
+  ✅ CONCOR: ₹420.00 (-0.40%)
+  ✅ PIDILITIND: ₹1592.60 (-0.77%)
+  ✅ TITAN: ₹4674.80 (+0.95%)
+  ⚠️ DEEPAKNTR: Failed
+  ✅ NTPC: ₹318.40 (-0.69%)
+  ✅ SUNPHARMA: ₹1900.95 (-0.63%)
+
+=======================================================
+MARKET SCAN - 2026-11-30 08:00
+=======================================================
+Sensitivity: high | Macro: neutral
+Thresholds: Drop <-1.0%, Rally >1.0%
+Scanned: 8 stocks | Opportunities: 5
+
+
+Top Movers:
+  Gainers: TITAN.BSE:+0.9%, TORNTPHARM.BSE:+0.4%, CONCOR.BSE:+-0.4%
+  Losers: MFSL.BSE:-1.5%, ADANIPOWER.BSE:-1.3%, PIDILITIND.BSE:-0.8%
+=======================================================
