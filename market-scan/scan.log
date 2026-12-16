@@ -3805,3 +3805,53 @@ Top Movers:
   Gainers: PIDILITIND.BSE:+3.0%, TITAN.BSE:+0.5%, SBIN.BSE:+0.0%
   Losers: KOTAKBANK.BSE:-1.3%, BHARTIARTL.BSE:-0.8%, HINDUNILVR.BSE:-0.8%
 =======================================================
+Starting Enhanced Market Scan...
+Fetching 10 quotes...
+  ✅ MFSL: ₹1379.45 (-0.56%)
+  ✅ ADANIPOWER: ₹188.60 (-0.63%)
+  ✅ CONCOR: ₹405.00 (-0.01%)
+  ✅ AARTIIND: ₹443.75 (-1.45%)
+  ✅ GODREJCP: ₹896.45 (+0.56%)
+  ⚠️ DEEPAKNTR: Failed
+  ✅ BAJAJ-AUTO: ₹10465.00 (+1.68%)
+  ✅ NTPC: ₹318.00 (+0.32%)
+  ✅ SUNPHARMA: ₹1931.90 (+1.03%)
+  ✅ CIPLA: ₹1496.25 (+0.18%)
+
+=======================================================
+MARKET SCAN - 2026-12-14 08:00
+=======================================================
+Sensitivity: high | Macro: neutral
+Thresholds: Drop <-1.0%, Rally >1.0%
+Scanned: 9 stocks | Opportunities: 7
+
+
+Top Movers:
+  Gainers: BAJAJ-AUTO.BSE:+1.7%, SUNPHARMA.BSE:+1.0%, GODREJCP.BSE:+0.6%
+  Losers: AARTIIND.BSE:-1.5%, ADANIPOWER.BSE:-0.6%, MFSL.BSE:-0.6%
+=======================================================
+Starting Enhanced Market Scan...
+Fetching 10 quotes...
+  ✅ ONGC: ₹220.30 (-0.45%)
+  ✅ COALINDIA: ₹388.00 (+0.04%)
+  ✅ POWERGRID: ₹266.00 (+0.70%)
+  ✅ DRREDDY: ₹1375.00 (-0.43%)
+  ✅ APOLLOHOSP: ₹9440.00 (+0.67%)
+  ✅ NTPC: ₹318.00 (+0.32%)
+  ✅ SUNPHARMA: ₹1931.90 (+1.03%)
+  ⚠️ CIPLA: Failed
+  ✅ INFY: ₹1205.00 (-1.63%)
+  ✅ BHARTIARTL: ₹2026.30 (+1.37%)
+
+=======================================================
+MARKET SCAN - 2026-12-15 08:00
+=======================================================
+Sensitivity: high | Macro: neutral
+Thresholds: Drop <-1.0%, Rally >1.0%
+Scanned: 9 stocks | Opportunities: 6
+
+
+Top Movers:
+  Gainers: BHARTIARTL.BSE:+1.4%, SUNPHARMA.BSE:+1.0%, POWERGRID.BSE:+0.7%
+  Losers: INFY.BSE:-1.6%, ONGC.BSE:-0.5%, DRREDDY.BSE:-0.4%
+=======================================================
