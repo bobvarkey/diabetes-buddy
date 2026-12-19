@@ -1,62 +1,17 @@
 {
-  "scan_date": "2026-12-15T08:00:18.781310",
-  "stocks_scanned": 9,
+  "scan_date": "2026-12-18T08:00:22.953466",
+  "stocks_scanned": 10,
   "opportunities": [
     {
-      "ticker": "POWERGRID.BSE",
-      "name": "POWERGRID",
-      "price": 266.0,
-      "change": 0.7004,
-      "signals": [
-        {
-          "type": "volatility",
-          "value": 2.0144431774990537,
-          "reason": "Range: 2.0%"
-        }
-      ],
-      "prediction_score": 10,
-      "recommendation": "NEUTRAL"
-    },
-    {
-      "ticker": "DRREDDY.BSE",
-      "name": "DRREDDY",
-      "price": 1375.0,
-      "change": -0.4345,
-      "signals": [
-        {
-          "type": "volatility",
-          "value": 2.0805860805860705,
-          "reason": "Range: 2.1%"
-        }
-      ],
-      "prediction_score": 10,
-      "recommendation": "NEUTRAL"
-    },
-    {
-      "ticker": "NTPC.BSE",
-      "name": "NTPC",
-      "price": 318.0,
-      "change": 0.3155,
-      "signals": [
-        {
-          "type": "volatility",
-          "value": 3.0109925123466588,
-          "reason": "Range: 3.0%"
-        }
-      ],
-      "prediction_score": 10,
-      "recommendation": "NEUTRAL"
-    },
-    {
-      "ticker": "SUNPHARMA.BSE",
-      "name": "SUNPHARMA",
-      "price": 1931.9,
-      "change": 1.0302,
+      "ticker": "COALINDIA.BSE",
+      "name": "COALINDIA",
+      "price": 387.0,
+      "change": 1.2162,
       "signals": [
         {
           "type": "price_rally",
-          "value": 1.0302,
-          "reason": "Rally: +1.0%"
+          "value": 1.2162,
+          "reason": "Rally: +1.2%"
         }
       ],
       "prediction_score": 15,
@@ -65,36 +20,36 @@
     {
       "ticker": "INFY.BSE",
       "name": "INFY",
-      "price": 1205.0,
-      "change": -1.6327,
+      "price": 1097.8,
+      "change": -2.5131,
       "signals": [
         {
           "type": "price_drop",
-          "value": -1.6327,
-          "reason": "Drop: -1.6%"
-        }
-      ],
-      "prediction_score": 15,
-      "recommendation": "NEUTRAL"
-    },
-    {
-      "ticker": "BHARTIARTL.BSE",
-      "name": "BHARTIARTL",
-      "price": 2026.3,
-      "change": 1.3682,
-      "signals": [
-        {
-          "type": "price_rally",
-          "value": 1.3682,
-          "reason": "Rally: +1.4%"
+          "value": -2.5131,
+          "reason": "Drop: -2.5%"
         },
         {
           "type": "volatility",
-          "value": 2.40126066184747,
-          "reason": "Range: 2.4%"
+          "value": 2.11868210790914,
+          "reason": "Range: 2.1%"
         }
       ],
-      "prediction_score": 25,
+      "prediction_score": 45,
+      "recommendation": "WATCH"
+    },
+    {
+      "ticker": "ICICIBANK.BSE",
+      "name": "ICICIBANK",
+      "price": 1659.0,
+      "change": 1.53,
+      "signals": [
+        {
+          "type": "price_rally",
+          "value": 1.53,
+          "reason": "Rally: +1.5%"
+        }
+      ],
+      "prediction_score": 15,
       "recommendation": "NEUTRAL"
     }
   ],

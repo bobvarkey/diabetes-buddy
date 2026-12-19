@@ -3855,3 +3855,82 @@ Top Movers:
   Gainers: BHARTIARTL.BSE:+1.4%, SUNPHARMA.BSE:+1.0%, POWERGRID.BSE:+0.7%
   Losers: INFY.BSE:-1.6%, ONGC.BSE:-0.5%, DRREDDY.BSE:-0.4%
 =======================================================
+Starting Enhanced Market Scan...
+Fetching 10 quotes...
+  ✅ HDFCBANK: ₹875.00 (-0.02%)
+  ⚠️ ICICIBANK: Failed
+  ✅ SBIN: ₹1119.50 (-0.75%)
+  ✅ LT: ₹4260.05 (+2.04%)
+  ✅ HINDUNILVR: ₹2174.00 (-0.28%)
+  ✅ INFY: ₹1166.00 (-1.97%)
+  ✅ BHARTIARTL: ₹2016.00 (-0.18%)
+  ✅ KOTAKBANK: ₹515.60 (-1.32%)
+  ⚠️ COLPAL: Failed
+  ✅ TITAN: ₹4783.05 (+0.27%)
+
+=======================================================
+MARKET SCAN - 2026-12-16 08:00
+=======================================================
+Sensitivity: high | Macro: neutral
+Thresholds: Drop <-1.0%, Rally >1.0%
+Scanned: 8 stocks | Opportunities: 3
+
+
+Top Movers:
+  Gainers: LT.BSE:+2.0%, TITAN.BSE:+0.3%, HDFCBANK.BSE:+-0.0%
+  Losers: INFY.BSE:-2.0%, KOTAKBANK.BSE:-1.3%, SBIN.BSE:-0.8%
+=======================================================
+Starting Enhanced Market Scan...
+Fetching 10 quotes...
+  ✅ TITAN: ₹4748.00 (-0.73%)
+  ✅ TORNTPHARM: ₹5182.55 (+1.03%)
+  ✅ MFSL: ₹1446.30 (+2.16%)
+  ✅ ADANIPOWER: ₹190.10 (-1.12%)
+  ⚠️ CONCOR: Failed
+  ⚠️ DEEPAKNTR: Failed
+  ✅ BAJAJ-AUTO: ₹10490.00 (-2.89%)
+  ✅ NTPC: ₹318.20 (-0.47%)
+  ✅ SUNPHARMA: ₹2080.10 (+1.86%)
+  ✅ CIPLA: ₹1515.00 (-0.90%)
+
+=======================================================
+MARKET SCAN - 2026-12-17 08:00
+=======================================================
+Sensitivity: high | Macro: neutral
+Thresholds: Drop <-1.0%, Rally >1.0%
+Scanned: 8 stocks | Opportunities: 5
+
+WATCH (30-50):
+  BAJAJ-AUTO.BSE ₹10490.00 (-2.89%) | 45
+
+Top Movers:
+  Gainers: MFSL.BSE:+2.2%, SUNPHARMA.BSE:+1.9%, TORNTPHARM.BSE:+1.0%
+  Losers: BAJAJ-AUTO.BSE:-2.9%, ADANIPOWER.BSE:-1.1%, CIPLA.BSE:-0.9%
+=======================================================
+Starting Enhanced Market Scan...
+Fetching 10 quotes...
+  ✅ HEROMOTOCO: ₹5290.00 (+0.38%)
+  ✅ EICHERMOT: ₹8367.40 (-0.39%)
+  ✅ ONGC: ₹215.25 (+0.21%)
+  ✅ COALINDIA: ₹387.00 (+1.22%)
+  ✅ POWERGRID: ₹267.25 (+0.85%)
+  ✅ NTPC: ₹318.85 (+0.20%)
+  ✅ SUNPHARMA: ₹2078.40 (-0.08%)
+  ✅ CIPLA: ₹1521.95 (+0.46%)
+  ✅ INFY: ₹1097.80 (-2.51%)
+  ✅ ICICIBANK: ₹1659.00 (+1.53%)
+
+=======================================================
+MARKET SCAN - 2026-12-18 08:00
+=======================================================
+Sensitivity: high | Macro: neutral
+Thresholds: Drop <-1.0%, Rally >1.0%
+Scanned: 10 stocks | Opportunities: 3
+
+WATCH (30-50):
+  INFY.BSE ₹1097.80 (-2.51%) | 45
+
+Top Movers:
+  Gainers: ICICIBANK.BSE:+1.5%, COALINDIA.BSE:+1.2%, POWERGRID.BSE:+0.8%
+  Losers: INFY.BSE:-2.5%, EICHERMOT.BSE:-0.4%, SUNPHARMA.BSE:-0.1%
+=======================================================
