@@ -3934,3 +3934,28 @@ Top Movers:
   Gainers: ICICIBANK.BSE:+1.5%, COALINDIA.BSE:+1.2%, POWERGRID.BSE:+0.8%
   Losers: INFY.BSE:-2.5%, EICHERMOT.BSE:-0.4%, SUNPHARMA.BSE:-0.1%
 =======================================================
+Starting Enhanced Market Scan...
+Fetching 10 quotes...
+  ✅ RELIANCE: ₹1245.75 (+0.16%)
+  ✅ TCS: ₹2540.00 (+1.80%)
+  ✅ HDFCBANK: ₹876.45 (+0.21%)
+  ✅ SBIN: ₹1110.00 (+2.47%)
+  ⚠️ BHARTIARTL: Failed
+  ✅ INFY: ₹1098.00 (+0.02%)
+  ✅ ICICIBANK: ₹1636.50 (-1.36%)
+  ✅ KOTAKBANK: ₹521.10 (+0.40%)
+  ✅ COLPAL: ₹1714.80 (+0.56%)
+  ⚠️ CONCOR: Failed
+
+=======================================================
+MARKET SCAN - 2026-12-21 08:00
+=======================================================
+Sensitivity: high | Macro: neutral
+Thresholds: Drop <-1.0%, Rally >1.0%
+Scanned: 8 stocks | Opportunities: 4
+
+
+Top Movers:
+  Gainers: SBIN.BSE:+2.5%, TCS.BSE:+1.8%, COLPAL.BSE:+0.6%
+  Losers: ICICIBANK.BSE:-1.4%, INFY.BSE:0.0%, RELIANCE.BSE:0.2%
+=======================================================

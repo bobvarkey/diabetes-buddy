@@ -1,55 +1,75 @@
 {
-  "scan_date": "2026-12-18T08:00:22.953466",
-  "stocks_scanned": 10,
+  "scan_date": "2026-12-21T08:00:17.026704",
+  "stocks_scanned": 8,
   "opportunities": [
     {
-      "ticker": "COALINDIA.BSE",
-      "name": "COALINDIA",
-      "price": 387.0,
-      "change": 1.2162,
+      "ticker": "TCS.BSE",
+      "name": "TCS",
+      "price": 2540.0,
+      "change": 1.8036,
       "signals": [
         {
           "type": "price_rally",
-          "value": 1.2162,
-          "reason": "Rally: +1.2%"
+          "value": 1.8036,
+          "reason": "Rally: +1.8%"
+        },
+        {
+          "type": "volatility",
+          "value": 2.8749764589199374,
+          "reason": "Range: 2.9%"
+        }
+      ],
+      "prediction_score": 25,
+      "recommendation": "NEUTRAL"
+    },
+    {
+      "ticker": "SBIN.BSE",
+      "name": "SBIN",
+      "price": 1110.0,
+      "change": 2.4742,
+      "signals": [
+        {
+          "type": "price_rally",
+          "value": 2.4742,
+          "reason": "Rally: +2.5%"
+        },
+        {
+          "type": "volatility",
+          "value": 3.180097849164594,
+          "reason": "Range: 3.2%"
+        }
+      ],
+      "prediction_score": 25,
+      "recommendation": "NEUTRAL"
+    },
+    {
+      "ticker": "ICICIBANK.BSE",
+      "name": "ICICIBANK",
+      "price": 1636.5,
+      "change": -1.3562,
+      "signals": [
+        {
+          "type": "price_drop",
+          "value": -1.3562,
+          "reason": "Drop: -1.4%"
         }
       ],
       "prediction_score": 15,
       "recommendation": "NEUTRAL"
     },
     {
-      "ticker": "INFY.BSE",
-      "name": "INFY",
-      "price": 1097.8,
-      "change": -2.5131,
+      "ticker": "COLPAL.BSE",
+      "name": "COLPAL",
+      "price": 1714.8,
+      "change": 0.5571,
       "signals": [
-        {
-          "type": "price_drop",
-          "value": -2.5131,
-          "reason": "Drop: -2.5%"
-        },
         {
           "type": "volatility",
-          "value": 2.11868210790914,
-          "reason": "Range: 2.1%"
+          "value": 2.210978855321262,
+          "reason": "Range: 2.2%"
         }
       ],
-      "prediction_score": 45,
-      "recommendation": "WATCH"
-    },
-    {
-      "ticker": "ICICIBANK.BSE",
-      "name": "ICICIBANK",
-      "price": 1659.0,
-      "change": 1.53,
-      "signals": [
-        {
-          "type": "price_rally",
-          "value": 1.53,
-          "reason": "Rally: +1.5%"
-        }
-      ],
-      "prediction_score": 15,
+      "prediction_score": 10,
       "recommendation": "NEUTRAL"
     }
   ],
