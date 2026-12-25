@@ -1,72 +1,97 @@
 {
-  "scan_date": "2026-12-21T08:00:17.026704",
-  "stocks_scanned": 8,
+  "scan_date": "2026-12-24T08:00:25.609073",
+  "stocks_scanned": 10,
   "opportunities": [
     {
-      "ticker": "TCS.BSE",
-      "name": "TCS",
-      "price": 2540.0,
-      "change": 1.8036,
-      "signals": [
-        {
-          "type": "price_rally",
-          "value": 1.8036,
-          "reason": "Rally: +1.8%"
-        },
-        {
-          "type": "volatility",
-          "value": 2.8749764589199374,
-          "reason": "Range: 2.9%"
-        }
-      ],
-      "prediction_score": 25,
-      "recommendation": "NEUTRAL"
-    },
-    {
-      "ticker": "SBIN.BSE",
-      "name": "SBIN",
-      "price": 1110.0,
-      "change": 2.4742,
-      "signals": [
-        {
-          "type": "price_rally",
-          "value": 2.4742,
-          "reason": "Rally: +2.5%"
-        },
-        {
-          "type": "volatility",
-          "value": 3.180097849164594,
-          "reason": "Range: 3.2%"
-        }
-      ],
-      "prediction_score": 25,
-      "recommendation": "NEUTRAL"
-    },
-    {
-      "ticker": "ICICIBANK.BSE",
-      "name": "ICICIBANK",
-      "price": 1636.5,
-      "change": -1.3562,
+      "ticker": "APOLLOHOSP.BSE",
+      "name": "APOLLOHOSP",
+      "price": 9525.05,
+      "change": -1.2232,
       "signals": [
         {
           "type": "price_drop",
-          "value": -1.3562,
-          "reason": "Drop: -1.4%"
+          "value": -1.2232,
+          "reason": "Drop: -1.2%"
+        },
+        {
+          "type": "volatility",
+          "value": 2.4084828372912996,
+          "reason": "Range: 2.4%"
         }
       ],
-      "prediction_score": 15,
+      "prediction_score": 25,
+      "recommendation": "NEUTRAL"
+    },
+    {
+      "ticker": "TCS.BSE",
+      "name": "TCS",
+      "price": 2494.0,
+      "change": -1.4327,
+      "signals": [
+        {
+          "type": "price_drop",
+          "value": -1.4327,
+          "reason": "Drop: -1.4%"
+        },
+        {
+          "type": "volatility",
+          "value": 2.3890919869578036,
+          "reason": "Range: 2.4%"
+        }
+      ],
+      "prediction_score": 25,
+      "recommendation": "NEUTRAL"
+    },
+    {
+      "ticker": "CIPLA.BSE",
+      "name": "CIPLA",
+      "price": 1563.0,
+      "change": 3.0323,
+      "signals": [
+        {
+          "type": "price_rally",
+          "value": 3.0323,
+          "reason": "Rally: +3.0%"
+        },
+        {
+          "type": "volatility",
+          "value": 3.292763157894734,
+          "reason": "Range: 3.3%"
+        }
+      ],
+      "prediction_score": 25,
+      "recommendation": "NEUTRAL"
+    },
+    {
+      "ticker": "INFY.BSE",
+      "name": "INFY",
+      "price": 1104.5,
+      "change": -1.1368,
+      "signals": [
+        {
+          "type": "price_drop",
+          "value": -1.1368,
+          "reason": "Drop: -1.1%"
+        },
+        {
+          "type": "volatility",
+          "value": 2.490251683800083,
+          "reason": "Range: 2.5%"
+        }
+      ],
+      "prediction_score": 25,
       "recommendation": "NEUTRAL"
     },
     {
       "ticker": "COLPAL.BSE",
       "name": "COLPAL",
-      "price": 1714.8,
-      "change": 0.5571,
+      "price": 1615.1,
+      "change": -0.4622,
       "signals": [
         {
           "type": "volatility",
-          "value": 2.210978855321262,
-          "reason": "Range: 2.2%"
+          "value": 2.5056176316680547,
+          "reason": "Range: 2.5%"
         }
       ],
       "prediction_score": 10,

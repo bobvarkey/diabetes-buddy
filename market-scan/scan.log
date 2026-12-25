@@ -3959,3 +3959,80 @@ Top Movers:
   Gainers: SBIN.BSE:+2.5%, TCS.BSE:+1.8%, COLPAL.BSE:+0.6%
   Losers: ICICIBANK.BSE:-1.4%, INFY.BSE:0.0%, RELIANCE.BSE:0.2%
 =======================================================
+Starting Enhanced Market Scan...
+Fetching 10 quotes...
+  ⚠️ PIDILITIND: Failed
+  ✅ TITAN: ₹4753.00 (+1.95%)
+  ✅ TORNTPHARM: ₹5110.00 (-3.68%)
+  ✅ MFSL: ₹1437.80 (+1.68%)
+  ✅ ADANIPOWER: ₹186.85 (-1.66%)
+  ✅ COLPAL: ₹1687.40 (-1.60%)
+  ✅ CONCOR: ₹403.30 (+0.27%)
+  ⚠️ BAJAJ-AUTO: Failed
+  ✅ NTPC: ₹319.50 (-1.02%)
+  ✅ SUNPHARMA: ₹2165.00 (-0.23%)
+
+=======================================================
+MARKET SCAN - 2026-12-22 08:00
+=======================================================
+Sensitivity: high | Macro: neutral
+Thresholds: Drop <-1.0%, Rally >1.0%
+Scanned: 8 stocks | Opportunities: 6
+
+WATCH (30-50):
+  TORNTPHARM.BSE ₹5110.00 (-3.68%) | 45
+
+Top Movers:
+  Gainers: TITAN.BSE:+2.0%, MFSL.BSE:+1.7%, CONCOR.BSE:+0.3%
+  Losers: TORNTPHARM.BSE:-3.7%, ADANIPOWER.BSE:-1.7%, COLPAL.BSE:-1.6%
+=======================================================
+Starting Enhanced Market Scan...
+Fetching 10 quotes...
+  ✅ MARUTI: ₹13592.00 (-0.19%)
+  ✅ HEROMOTOCO: ₹5271.50 (-0.91%)
+  ✅ EICHERMOT: ₹8400.00 (-0.04%)
+  ✅ ONGC: ₹216.00 (-0.55%)
+  ✅ COALINDIA: ₹388.75 (+0.32%)
+  ✅ BAJAJ-AUTO: ₹10351.00 (-0.38%)
+  ✅ NTPC: ₹316.60 (-0.91%)
+  ✅ SUNPHARMA: ₹2150.00 (-0.69%)
+  ✅ CIPLA: ₹1517.00 (-0.98%)
+  ✅ INFY: ₹1117.20 (+0.20%)
+
+=======================================================
+MARKET SCAN - 2026-12-23 08:00
+=======================================================
+Sensitivity: high | Macro: neutral
+Thresholds: Drop <-1.0%, Rally >1.0%
+Scanned: 10 stocks | Opportunities: 1
+
+
+Top Movers:
+  Gainers: COALINDIA.BSE:+0.3%, INFY.BSE:+0.2%, EICHERMOT.BSE:+-0.0%
+  Losers: CIPLA.BSE:-1.0%, HEROMOTOCO.BSE:-0.9%, NTPC.BSE:-0.9%
+=======================================================
+Starting Enhanced Market Scan...
+Fetching 10 quotes...
+  ✅ APOLLOHOSP: ₹9525.05 (-1.22%)
+  ✅ RELIANCE: ₹1233.90 (-0.04%)
+  ✅ TCS: ₹2494.00 (-1.43%)
+  ✅ HDFCBANK: ₹864.00 (+0.12%)
+  ✅ SBIN: ₹1091.00 (+0.54%)
+  ✅ CIPLA: ₹1563.00 (+3.03%)
+  ✅ INFY: ₹1104.50 (-1.14%)
+  ✅ ICICIBANK: ₹1634.00 (+0.74%)
+  ✅ KOTAKBANK: ₹509.60 (-0.95%)
+  ✅ COLPAL: ₹1615.10 (-0.46%)
+
+=======================================================
+MARKET SCAN - 2026-12-24 08:00
+=======================================================
+Sensitivity: high | Macro: neutral
+Thresholds: Drop <-1.0%, Rally >1.0%
+Scanned: 10 stocks | Opportunities: 5
+
+
+Top Movers:
+  Gainers: CIPLA.BSE:+3.0%, ICICIBANK.BSE:+0.7%, SBIN.BSE:+0.5%
+  Losers: TCS.BSE:-1.4%, APOLLOHOSP.BSE:-1.2%, INFY.BSE:-1.1%
+=======================================================
