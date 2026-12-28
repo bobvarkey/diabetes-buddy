@@ -4036,3 +4036,30 @@ Top Movers:
   Gainers: CIPLA.BSE:+3.0%, ICICIBANK.BSE:+0.7%, SBIN.BSE:+0.5%
   Losers: TCS.BSE:-1.4%, APOLLOHOSP.BSE:-1.2%, INFY.BSE:-1.1%
 =======================================================
+Starting Enhanced Market Scan...
+Fetching 10 quotes...
+  ✅ HINDUNILVR: ₹2123.35 (-2.60%)
+  ⚠️ TITAN: Failed
+  ⚠️ TORNTPHARM: Failed
+  ✅ MFSL: ₹1429.00 (+1.32%)
+  ✅ ADANIPOWER: ₹191.00 (+1.06%)
+  ✅ KOTAKBANK: ₹510.20 (+0.12%)
+  ⚠️ COLPAL: Failed
+  ✅ PIDILITIND: ₹1581.00 (-0.70%)
+  ✅ CONCOR: ₹399.70 (-0.32%)
+  ✅ BAJAJ-AUTO: ₹10406.20 (+0.62%)
+
+=======================================================
+MARKET SCAN - 2026-12-25 08:00
+=======================================================
+Sensitivity: high | Macro: neutral
+Thresholds: Drop <-1.0%, Rally >1.0%
+Scanned: 7 stocks | Opportunities: 4
+
+WATCH (30-50):
+  HINDUNILVR.BSE ₹2123.35 (-2.60%) | 45
+
+Top Movers:
+  Gainers: MFSL.BSE:+1.3%, ADANIPOWER.BSE:+1.1%, BAJAJ-AUTO.BSE:+0.6%
+  Losers: HINDUNILVR.BSE:-2.6%, PIDILITIND.BSE:-0.7%, CONCOR.BSE:-0.3%
+=======================================================
