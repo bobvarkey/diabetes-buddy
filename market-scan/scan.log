@@ -4141,3 +4141,31 @@ Top Movers:
   Gainers: BHARTIARTL.BSE:+0.5%, KOTAKBANK.BSE:+0.4%, HINDUNILVR.BSE:+0.0%
   Losers: TORNTPHARM.BSE:-1.3%, CONCOR.BSE:-0.9%, COLPAL.BSE:-0.4%
 =======================================================
+Starting Enhanced Market Scan...
+Fetching 10 quotes...
+  ✅ CONCOR: ₹385.90 (-2.06%)
+  ✅ AARTIIND: ₹435.35 (-2.09%)
+  ✅ GODREJCP: ₹834.45 (-0.41%)
+  ✅ MARUTI: ₹12888.00 (-0.79%)
+  ⚠️ BAJAJ-AUTO: Failed
+  ⚠️ DEEPAKNTR: Failed
+  ⚠️ NTPC: Failed
+  ✅ SUNPHARMA: ₹2205.00 (+2.13%)
+  ✅ CIPLA: ₹1510.50 (-0.30%)
+  ⚠️ APOLLOHOSP: Failed
+
+=======================================================
+MARKET SCAN - 2026-12-31 08:00
+=======================================================
+Sensitivity: high | Macro: neutral
+Thresholds: Drop <-1.0%, Rally >1.0%
+Scanned: 6 stocks | Opportunities: 6
+
+WATCH (30-50):
+  CONCOR.BSE ₹385.90 (-2.06%) | 35
+  AARTIIND.BSE ₹435.35 (-2.09%) | 35
+
+Top Movers:
+  Gainers: SUNPHARMA.BSE:+2.1%, CIPLA.BSE:+-0.3%, GODREJCP.BSE:+-0.4%
+  Losers: AARTIIND.BSE:-2.1%, CONCOR.BSE:-2.1%, MARUTI.BSE:-0.8%
+=======================================================
